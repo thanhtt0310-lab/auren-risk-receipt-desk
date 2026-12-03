@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "mode": "live-hosted-api",
+  "startedAt": "2026-12-03T10:30:22.852Z",
+  "completedAt": "2026-12-03T10:30:23.333Z",
+  "durationMs": 479,
+  "upstream": "https://auren-api-8yrq.onrender.com/risk",
+  "httpStatus": 200,
+  "responseSha256": "33709203289310137d07b12149773948fe365d5b5b8fcfdd75949ca1298fc408",
+  "request": {
+    "weights": {
+      "NVDA": 40,
+      "MSFT": 30,
+      "GOOGL": 20,
+      "ETH-USD": 10
+    }
+  },
+  "result": {
+    "score": 65,
+    "level": "High",
+    "normalized_weights": {
+      "NVDA": 0.4,
+      "MSFT": 0.3,
+      "GOOGL": 0.2,
+      "ETH-USD": 0.1
+    },
+    "reasons": [
+      "Largest holding is 40% (over 30%)",
+      "Behaves like only 3.3 assets",
+      "Worst past fall was -32% (deeper than -30%)",
+      "90% sits in one sector"
+    ],
+    "concentration": {
+      "top_asset": "NVDA",
+      "top_weight": 0.4,
+      "top3_weight": 0.9,
+      "hhi": 0.3,
+      "effective_assets": 3.33
+    },
+    "volatility": 0.263,
+    "max_drawdown": -0.3169,
+    "sector_exposure": {
+      "Big Tech": 0.9,
+      "Crypto": 0.1
+    },
+    "stress": {
+      "Big Tech falls 20%": -0.18,
+      "Chip selloff (semis fall 25%)": -0.1,
+      "NVDA falls 15%": -0.06,
+      "Crypto crash 40%": -0.04,
+      "Broad selloff": -0.165
+    },
+    "disclaimer": "Analytics only, not investment advice."
+  },
+  "sourceReferenceCommit": "0a355675113bb77bc25ba00e19d637b554339dde",
+  "deployedCommit": null,
+  "syntheticPortfolio": true,
+  "marketDataProvenance": "Not reported by the API. Historical fallback/proxy data may be used; live market freshness is not verified.",
+  "publicEvidenceScope": "Derived-metric summary only. Historical series and other unselected API fields are omitted; responseSha256 refers to the original full response, not this summary.",
+  "omittedResultFields": [
+    "hits",
+    "dates",
+    "price_series",
+    "drawdown_series",
+    "correlation_matrix",
+    "correlated_pairs",
+    "worst_historical_periods"
+  ],
+  "historicalWindow": {
+    "first": "2024-12-03",
+    "last": "2026-12-03",
+    "samples": 731
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "risk-receipt-desk",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Independent AUREN Risk API client with explicit live/recorded modes and exportable run receipts.",
+  "engines": {"node": ">=22"},
+  "scripts": {"start": "node server.mjs", "test": "node --test test/*.test.mjs", "capture": "node capture.mjs"},
+  "license": "MIT"
+}

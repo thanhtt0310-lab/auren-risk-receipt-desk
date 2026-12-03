@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Risk Receipt Desk · AUREN integration</title><link rel="stylesheet" href="./style.css"></head>
+<body><main>
+<header><a class="brand" href="https://github.com/Ayush441-python/AUREN">AUREN <span>/ independent integration</span></a><span class="pill">ANALYTICS ONLY</span></header>
+<section class="intro"><p class="eyebrow">A result you can inspect</p><h1>Risk, with a receipt.</h1><p>Send a synthetic portfolio to the AUREN Risk API. Inspect the explanation, compare runs and export the exact request and response.</p></section>
+<div class="layout"><section class="card input"><div class="section-title"><h2>01 · Portfolio</h2><span class="muted">Percentage weights</span></div>
+<p class="note">Synthetic examples only. This public demo needs no wallet, credentials or personal holdings.</p>
+<label for="weights">Symbols and allocations <span>(must total 100)</span></label><textarea id="weights" spellcheck="false" rows="8">{
+  "NVDA": 40,
+  "MSFT": 30,
+  "GOOGL": 20,
+  "ETH-USD": 10
+}</textarea>
+<div class="actions"><button id="run">Run live API</button><button class="secondary" id="recorded">Open recorded run</button></div>
+<p id="status" role="status">Live mode requires the local Node client. It calls AUREN's advertised hosted API. Static hosting supports recorded evidence only; no recording substitutes for a failed live call.</p>
+<details><summary>How to run this integration</summary><p>Run <code>npm start</code> in this client directory and open localhost:18766. No package installation, API key or wallet is needed. A local AUREN endpoint is an optional alternative.</p><p><a href="https://github.com/Ayush441-python/AUREN#quickstart--local-setup">Upstream setup</a></p></details></section>
+<section class="card output" aria-live="polite"><div class="section-title"><h2>02 · Risk result</h2><span id="mode" class="mode">NO RUN YET</span></div>
+<div class="score-row"><div><span id="score" class="score">—</span><span class="outof"> / 100</span></div><div><strong id="level">Waiting for a run</strong><p id="comparison" class="muted">API output appears here.</p></div></div>
+<h3>Why this score?</h3><ul id="reasons"><li>Run the API or open an authentic recorded response to inspect the source explanation.</li></ul>
+<div class="facts"><div><span>TOP HOLDING</span><strong id="top">—</strong></div><div><span>EFFECTIVE ASSETS</span><strong id="effective">—</strong></div><div><span>ANNUAL VOLATILITY</span><strong id="volatility">—</strong></div><div><span>MAX DRAWDOWN</span><strong id="drawdown">—</strong></div></div>
+<div class="receipt"><div class="section-title"><h3>Run receipt</h3><button class="text-button" id="download" disabled>Export JSON ↗</button></div><dl><dt>Captured</dt><dd id="timestamp">—</dd><dt>Response</dt><dd id="http">—</dd><dt>Source reference</dt><dd id="commit">Not captured</dd><dt>Evidence</dt><dd id="evidence">A live request has not completed.</dd></dl></div>
+<details><summary>Inspect the response receipt</summary><pre id="raw">No response yet.</pre></details></section></div>
+<footer><p>Independent, AI-assisted open-source integration by <a href="https://github.com/thanhtt0310-lab">thanhtt0310-lab</a>. Risk metrics come from AUREN; this client does not generate investment recommendations.</p><p>Past performance does not predict future results. No reward or payment is implied by this demo.</p></footer>
+</main><script type="module" src="./app.mjs"></script></body></html>
